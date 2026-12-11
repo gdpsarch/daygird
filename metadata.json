@@ -1,0 +1,6 @@
+{
+  "name": "DayGrid — Activity Heatmap Tracker",
+  "description": "A GitHub-style Monday-first contribution heatmap tracker for logging and visualizing multiple custom daily habits and metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
